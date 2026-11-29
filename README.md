@@ -1,1 +1,3 @@
-# JavaFullStackTraining-2
+# JavaFullStackTraining
+Daily Progress of my Java Full Stack Development Training.
+Starting From Modern Java.
